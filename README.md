@@ -50,7 +50,7 @@ kofi/
         ├── data.js         # Cafés, categories, sizes and nutrition data
         ├── store.js        # Auth state, cart and helpers
         ├── components/     # Navbar, Footer, CartDrawer
-        └── pages/          # 10 page views (Home, Menu, Product, Locations, Checkout, Account, Admin...)
+        └── pages/          # 10 page views (Home, Menu, Product, Admin...)
 ```
 
 ## Environment Variables
